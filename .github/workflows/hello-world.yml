@@ -4,7 +4,6 @@ name: Auto Append Hello World
 on:
   schedule:
     - cron: '19 */2 * * *'
-      timezone: 'Asia/Jakarta'
   workflow_dispatch:
 
 permissions:
